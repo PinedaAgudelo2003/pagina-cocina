@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Cocina</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <h1>Bienvenido a Mi Cocina</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#recetas">Recetas</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#reservar">Reservar</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="seccion">
+        <h2>Tu lugar favorito de cocina</h2>
+        <p>Descubre recetas únicas, tips de cocina y todo lo que necesitas para convertirte en un chef en casa.</p>
+    </section>
+
+    <!-- Sección Recetas -->
+    <section id="recetas" class="seccion">
+        <h2>Recetas Destacadas</h2>
+        <div class="grid-recetas">
+            <article class="tarjeta">
+                <img src="Pasta.jpg" alt="Receta 1">
+                <h3>Pasta al Pesto</h3>
+                <p>Una deliciosa pasta con salsa casera de albahaca.</p>
+            </article>
+            <article class="tarjeta">
+                <img src="Paella.jpg" alt="Receta 2">
+                <h3>Paella Española</h3>
+                <p>El clásico plato mediterráneo con mariscos frescos.</p>
+            </article>
+            <article class="tarjeta">
+                <img src="Postre fresa.jpg" alt="Receta 3">
+                <h3>Postre de Fresas</h3>
+                <p>Un dulce final con fresas frescas y crema batida.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Sección Galería -->
+    <section id="galeria" class="seccion">
+        <h2>Galería</h2>
+        <div class="galeria">
+            <img src="Plato 1.jpg" alt="Plato 1">
+            <img src="Plato 2.jpg" alt="Plato 2">
+            <img src="Plato 3.jpg" alt="Plato 3">
+            <img src="Plato 4.jpg" alt="Plato 4">
+        </div>
+    </section>
+
+    <!-- Sección Reservar -->
+    <section id="reservar" class="seccion">
+        <h2>Reservar</h2>
+        <form action="#" method="post" class="formulario">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="fecha">Fecha:</label>
+            <input type="date" id="fecha" name="fecha" required>
+
+            <label for="personas">Número de personas:</label>
+            <input type="number" id="personas" name="personas" min="1" required>
+
+            <button type="submit">Reservar</button>
+        </form>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="seccion">
+        <h2>Contacto</h2>
+        <form action="#" method="post" class="formulario">
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 Mi Cocina | Diseñado con ❤️</p>
+    </footer>
+</body>
+</html>
